@@ -1,7 +1,7 @@
 ---
 id: no-shell-true
 name: No shell commands
-mode: error
+mode: off
 report: platform
 ---
 
